@@ -1,0 +1,13 @@
+{
+    "name": "smart-campus-recruitment-system",
+    "version": "1.0.0",
+    "description": "Master Orchestrator for Smart Campus Recruitment System",
+    "scripts": {
+        "server": "npm start --prefix server",
+        "client": "npm run dev --prefix client",
+        "dev": "concurrently \"npm run server\" \"npm run client\""
+    },
+    "dependencies": {
+        "concurrently": "^9.2.1"
+    }
+}
